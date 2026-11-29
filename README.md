@@ -7,21 +7,24 @@
 <p align="center"><b>A pixel-art town management sim. Build the town, raise the heroes, send them into the dark.</b></p>
 
 <p align="center">
-  <img src="images/town.png" alt="The town at midday">
+  <img src="images/town.gif" alt="An afternoon in the town: heroes walk between the inns, the tavern and the shops">
 </p>
 
+- **What:** a town management sim where you build the town and send heroes on expeditions, from the first inn
+  to a real ending.
+- **My part:** design, direction, playtesting and balance, built with Claude Code writing the code.
+- **In numbers:** made in two and a half weeks, 644 automated tests, balance checked by bots playing 24 whole towns.
+
 > This repository is a showcase: pictures and a description of the project. The source code is private, and
-> the game is in a closed play test with friends.
+> the game is in a closed play test with friends. More of my work: **[my portfolio](https://eerihyppanen.github.io/portfolio/)**.
 
 ## At a glance
 
-| | |
-|---|---|
-| **Role** | Game designer, director and producer (solo project) |
-| **Built with** | Claude Code (an AI coding assistant) writing the code, under my direction |
-| **Stack** | TypeScript, Phaser 3, Vite, Vitest, Electron |
-| **Time** | 31 October to 16 November 2026, about two and a half weeks |
-| **Status** | Playable from start to ending; a Windows build is out with play testers |
+- **Role:** game designer, director and producer (solo project)
+- **Built with:** Claude Code (an AI coding assistant) writing the code, under my direction
+- **Stack:** TypeScript, Phaser 3, Vite, Vitest, Electron
+- **Time:** 31 October to 16 November 2026, about two and a half weeks
+- **Status:** playable from start to ending; a Windows build is out with play testers
 
 ## The game
 
@@ -92,12 +95,19 @@ described steps.
 
 ## Pictures
 
-| | |
-|---|---|
-| ![The five classes](images/heroes.png) | ![Raid night](images/raid-night.png) |
-| The five classes, drawn in code. | The evening before a raid: the full wall and lit watchtowers. |
-| ![Arena](images/arena.png) | ![Expedition report](images/report.png) |
-| Pit fighters in the arena. | An expedition report from the Old Mine. |
+<table>
+  <tr>
+    <td width="50%"><img src="images/town.png" alt="The town at midday"><br>The town at midday, day 174.</td>
+    <td width="50%"><img src="images/heroes.png" alt="The five classes"><br>The five classes, drawn in code.</td>
+  </tr>
+  <tr>
+    <td><img src="images/raid-night.png" alt="Raid night"><br>The evening before a raid: the full wall and lit watchtowers.</td>
+    <td><img src="images/arena.png" alt="Arena"><br>Pit fighters in the arena.</td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><img src="images/report.png" width="50%" alt="Expedition report"><br>An expedition report from the Old Mine.</td>
+  </tr>
+</table>
 
 <details>
 <summary>The ending screen (spoiler)</summary>
@@ -119,6 +129,7 @@ The town's whole story, and a last choice.
 ## Status
 
 In a closed play test. The source code is private; I'm happy to walk through it or show the game on request.
+You can reach me through [my portfolio](https://eerihyppanen.github.io/portfolio/).
 
 ---
 
